@@ -1,0 +1,168 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Manrope", sans-serif;
+    background-color: hsl(210, 46%, 95%);
+    color: hsl(217, 19%, 35%);
+
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.main_container {
+    max-width: 350px;
+
+    background: white;
+
+    border-radius: 20px;
+
+    box-shadow: 7px 5px 15px hsl(212, 23%, 69%);
+}
+
+.drawers {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 20px 20px 0 0;
+}
+
+.text_container {
+    padding: 1rem;
+    margin-top: 1rem;
+    line-height: 1.5;
+}
+
+.text_container p {
+    margin-top: 1rem;
+
+    font-size: 0.9rem;
+
+    line-height: 1.7;
+
+    color: hsl(214, 17%, 51%);
+}
+
+.contacts_container {
+    width: 100%;
+}
+
+.name_container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 1rem;
+}
+
+.main_info {
+    display: flex;
+    gap: 10px;
+}
+
+.portrait {
+    width: 48px;
+    height: 48px;
+
+    border-radius: 50%;
+}
+
+.main_info_text {
+    align-self: center;
+    font-size: 0.8rem;
+}
+
+.main_info_text p {
+    color: hsl(212, 23%, 69%);
+}
+
+.share_icon,
+.share_close {
+    width: 32px;
+    height: 32px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    background-color: hsl(210, 46%, 95%);
+
+    cursor: pointer;
+}
+
+.share_container {
+    background-color: hsl(217, 19%, 35%);
+
+    color: hsl(212, 23%, 69%);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 2.1rem;
+
+    border-radius: 0 0 20px 20px;
+}
+
+.shares {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.shares p {
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+
+.not_active {
+    display: none;
+}
+
+.attribution {
+    margin-top: 2rem;
+    font-size: 11px;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+
+@media (min-width:1000px) {
+
+    .main_container {
+        max-width: 900px;
+        display: flex;
+    }
+
+    .image_container {
+        width: 40%;
+    }
+
+    .text {
+        width: 60%;
+    }
+
+    .drawers {
+        border-radius: 20px 0 0 20px;
+        height: 100%;
+    }
+    .share_container{
+        border-radius: 0 0 20px 0px;
+    }
+        
+}
